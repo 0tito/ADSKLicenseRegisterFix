@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AvaloniaProject">
+    <option name="projectPerEditor">
+      <map>
+        <entry key="ASDKLicenseRegisterFix/App.axaml" value="ASDKLicenseRegisterFix/ASDKLicenseRegisterFix.csproj" />
+        <entry key="ASDKLicenseRegisterFix/MainWindow.axaml" value="ASDKLicenseRegisterFix/ASDKLicenseRegisterFix.csproj" />
+      </map>
+    </option>
+  </component>
+</project>
